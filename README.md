@@ -4,6 +4,15 @@
 
 This project demonstrates an end-to-end data analysis workflow using Microsoft Excel. The goal was to clean a real-world dataset, analyse customer purchasing behaviour, and present insights through an interactive dashboard.
 
+### Key Questions Answered
+
+- Do higher income customers buy bikes more often?
+- How does commute distance influence purchases?
+- Which age bracket buys bikes most?
+- Does education level affect purchase likelihood?
+- How do region & lifestyle factors shape behaviour?
+
+
 ---
 
 ## Step 1: Raw Data Review
@@ -66,3 +75,7 @@ The Excel dashboard provides an interactive overview of customer demographics an
 - Interactive slicers reveal that **region, marital status, and home ownership** influence purchasing patterns, allowing users to explore trends across different customer segments.
 
 Overall, the dashboard highlights how income, lifestyle, and demographic factors combine to influence bike purchasing decisions.
+
+## Conclusion
+
+This analysis shows that demographic and behavioural factors such as income, commute distance, age bracket, and education level are correlated with customer bike purchases. The interactive dashboard enables exploration of customer segments and supports data-driven decision making.
